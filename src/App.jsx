@@ -5,6 +5,7 @@ import Register from './components/auth/Register.jsx';
 import Login from './components/auth/Login.jsx';
 import Home from './components/home.jsx';
 import { Routes, Route } from 'react-router-dom';
+import AdminAddProduct from './components/AdminAddProduct.jsx';
 
 const App = () => {
   const [user, setUser] = useState(null);
@@ -31,6 +32,7 @@ const App = () => {
         <Route path="/" element={<Home user={user} />} />
         <Route path="/login" element={<Login setUser={setUser}/>} />
         <Route path="/register" element={<Register />} />
+        <Route path="/admin/add-product" element={<AdminAddProduct />} />
       </Routes>
     </div>
   )

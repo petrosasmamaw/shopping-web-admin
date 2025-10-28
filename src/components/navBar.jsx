@@ -14,8 +14,9 @@ const NavBar = ({ user, setUser }) => {
       <div className="nav-actions">
         {user ? (
           <>
-            <Link to="/"><button className="ghost">Profile</button></Link>
-            <Link to="/"><button className="primary" onClick={handleLogout}>Logout</button></Link>
+            <Link to="/"><button className="ghost">Home</button></Link>
+            <Link to="/admin/add-product"><button className="ghost">Add Product</button></Link>
+            <button className="primary" onClick={handleLogout}>Logout</button>
           </>
         ) : (
           <>
@@ -27,4 +28,5 @@ const NavBar = ({ user, setUser }) => {
     </header>
   );
 };
+
 export default NavBar;
